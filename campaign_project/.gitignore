@@ -1,0 +1,27 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Django/Project files
+*.log
+db.sqlite3
+*.sqlite3
+
+# Environment variables
+.env
+
+# Celery
+celerybeat-schedule*
+celerybeat.pid
+
+# VS Code
+.vscode/
+
+# OS files
+.DS_Store
